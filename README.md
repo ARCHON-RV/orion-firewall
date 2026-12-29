@@ -65,6 +65,41 @@ Technology choices may evolve during development.
 
 Compatibility is subject to testing and may vary by release.
 
+## System Requirements
+
+### Minimum Requirements
+
+| Component | Requirement |
+|---|---|
+| CPU | 2 vCPU |
+| RAM | 4 GB |
+| Storage | 20 GB SSD |
+| Architecture | x86_64 (AMD64) |
+| Operating System | Debian 12/13, Ubuntu 24.04 LTS |
+| Linux Kernel | 5.15 or newer |
+| Init System | systemd |
+| Container Runtime | Docker Engine |
+| Container Orchestration | Docker Compose V2 |
+
+### Recommended Requirements
+
+| Component | Requirement |
+|---|---|
+| CPU | 4 vCPU or higher |
+| RAM | 8 GB or higher |
+| Storage | 40 GB SSD or higher |
+| Architecture | x86_64 (AMD64) |
+| Operating System | Ubuntu 24.04 LTS or compatible Debian release |
+
+### Additional Requirements
+
+- Root or sudo privileges for system-level configuration.
+- Internet connectivity for installation and updates.
+- Available network ports required by the deployment configuration.
+- Docker-compatible Linux environment.
+
+> **Note:** Minimum specifications are preliminary estimates and have not yet been validated through performance testing. Actual resource consumption depends on network traffic, monitored interfaces, honeypot instances, and log retention settings.
+
 ## Security Principles
 
 - Honeypot instances run in isolated Docker containers.
